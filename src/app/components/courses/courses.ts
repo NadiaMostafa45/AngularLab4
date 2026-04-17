@@ -5,9 +5,10 @@ import { Course } from '../../models/course';
 import { FormsModule } from '@angular/forms';
 import { DiscountPipe } from '../../pipes/discount-pipe';
 import { DisableAfterClick } from '../../directives/disable-after-click';
+import { RouterModule } from '@angular/router';
 @Component({
   selector: 'app-courses',
-  imports: [NgClass ,CommonModule, FormsModule, DiscountPipe, DisableAfterClick],
+  imports: [NgClass ,CommonModule, FormsModule, DiscountPipe, DisableAfterClick,[RouterModule]],
   templateUrl: './courses.html',
   styleUrl: './courses.css',
 })

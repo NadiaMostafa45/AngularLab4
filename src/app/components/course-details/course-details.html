@@ -1,0 +1,26 @@
+<div class="details-container">
+
+  <h2> Course Details</h2>
+
+  <div *ngIf="course" class="card">
+    
+    <div class="card-header">
+      <h3>{{ course.name }}</h3>
+    </div>
+
+    <div class="card-body">
+      <p><strong>ID:</strong> {{ course.id }}</p>
+      <p><strong>Category ID:</strong> {{ course.catId }}</p>
+    </div>
+
+    <div class="card-footer">
+      <button routerLink="/courses">⬅ Back to Courses</button>
+    </div>
+
+  </div>
+
+  <div *ngIf="!course" class="not-found">
+    <p> Course not found</p>
+  </div>
+
+</div>
